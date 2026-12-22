@@ -1,1 +1,1930 @@
 
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sonu Yadav | Software Engineer &amp; Software Developer 2026</title>
+    <meta
+      name="description"
+      content="Senior Software Developer specializing in ERP, CMS, healthcare, and fintech applications using PHP, Laravel, CodeIgniter, REST APIs, and MySQL."
+    />
+    <meta
+      name="keywords"
+      content="Sonu Yadav, Software Developer, PHP Developer, Laravel Developer, CodeIgniter, Backend Engineer, Full Stack Developer"
+    />
+    <meta name="author" content="Sonu Yadav" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://shyammilanyadav.vercel.app/" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Sonu Yadav | Software Engineer &amp; Software Developer"
+    />
+    <meta
+      property="og:description"
+      content="Senior Software Developer specializing in ERP, CMS, healthcare, and fintech applications using PHP, Laravel, CodeIgniter, REST APIs, and MySQL."
+    />
+    <meta property="og:url" content="https://shyammilanyadav.vercel.app/" />
+    <meta property="og:image" content="assets/images/uploads/shyamyadav.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Sonu Yadav | PHP &amp; Software Developer"
+    />
+    <meta
+      name="twitter:description"
+      content="Backend developer specializing in PHP, CodeIgniter, Laravel and API integrations."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #0b1020;
+        --bg2: #111833;
+        --card: #151d3b;
+        --line: #26305a;
+        --text: #e8ebf7;
+        --mute: #97a0c4;
+        --acc: #6c8cff;
+        --acc2: #3ddbb0;
+        --r: 14px;
+      }
+      :root[data-theme="light"] {
+        --bg: #f6f7fc;
+        --bg2: #eceffa;
+        --card: #fff;
+        --line: #d9ddf0;
+        --text: #141a33;
+        --mute: #5a6388;
+        --acc: #3b5bdb;
+        --acc2: #0b9e7a;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: Inter, system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .wrap {
+        max-width: 1100px;
+        margin: auto;
+        padding: 0 20px;
+      }
+      section {
+        padding: 80px 0;
+      }
+      h2 {
+        font-size: clamp(1.8rem, 4vw, 2.4rem);
+        line-height: 1.2;
+        margin: 6px 0 10px;
+      }
+      .tag {
+        color: var(--acc);
+        font-weight: 600;
+        font-size: 0.9rem;
+      }
+      .sub {
+        color: var(--mute);
+        max-width: 620px;
+        margin-bottom: 34px;
+      }
+      .mono {
+        font-family: "JetBrains Mono", monospace;
+      }
+      .logo {
+        font-weight: 800;
+        font-size: 1.5rem;
+      }
+      .logo span {
+        color: var(--acc);
+      }
+      .sy {
+        width: calc(var(--w) - 2px);
+        height: calc(var(--w) - 2px);
+        border-radius: 15px;
+        display: grid;
+        place-items: center;
+        font-weight: 800;
+        font-size: 1.15rem;
+        color: #fff;
+        background: linear-gradient(135deg, #4f8cff, #3ddbf0);
+        box-shadow: 0 6px 20px -8px #4f8cff;
+        flex: none;
+      }
+      #side {
+        position: fixed;
+        inset: 0 auto 0 0;
+        width: 90px;
+        z-index: 30;
+        background: var(--bg2);
+        border-right: 1px solid var(--line);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: clamp(14px, 4.5vh, 46px);
+        padding: clamp(12px, 3vh, 24px) 0;
+        overflow: hidden;
+        --w: 56px;
+        scrollbar-width: none;
+      }
+      #side::-webkit-scrollbar {
+        display: none;
+      }
+      #menu {
+        list-style: none;
+        display: grid;
+        gap: clamp(4px, 1.1vh, 10px);
+      }
+      .ib {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        width: var(--w);
+        height: var(--w);
+        border-radius: 16px;
+        color: var(--mute);
+        border: 1px solid transparent;
+        background: none;
+        cursor: pointer;
+        font: inherit;
+        font-weight: 500;
+        transition: 0.2s;
+      }
+      .ib svg {
+        width: 22px;
+        height: 22px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        flex: none;
+      }
+      .ib:hover {
+        color: var(--text);
+        background: var(--card);
+      }
+      #menu a.on {
+        color: var(--acc);
+        background: var(--card);
+        border-color: var(--line);
+      }
+      #menu a.on::before {
+        content: "";
+        position: absolute;
+        left: calc((var(--w) - 90px) / 2);
+        top: 22%;
+        bottom: 22%;
+        width: 4px;
+        border-radius: 0 4px 4px 0;
+        background: var(--acc);
+      }
+      .lb {
+        display: none;
+      }
+      .soc {
+        margin-top: auto;
+        display: grid;
+        gap: 6px;
+        justify-items: center;
+        padding-top: clamp(8px, 2vh, 16px);
+        border-top: 1px solid var(--line);
+        width: calc(var(--w) - 10px);
+      }
+      .soc .ib {
+        width: calc(var(--w) - 10px);
+        height: calc(var(--w) - 10px);
+        border-radius: 12px;
+      }
+      .soc .ib svg {
+        width: 20px;
+        height: 20px;
+      }
+      #theme {
+        color: #f5b324;
+      }
+      .topbar,
+      #overlay {
+        display: none;
+      }
+      main,
+      footer {
+        margin-left: 90px;
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 40px;
+        align-items: center;
+        padding: 70px 0 50px;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border: 1px solid var(--line);
+        border-radius: 99px;
+        padding: 5px 14px;
+        font-size: 0.85rem;
+        color: var(--mute);
+      }
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--acc2);
+        box-shadow: 0 0 0 4px color-mix(in srgb, var(--acc2) 25%, transparent);
+      }
+      h1 {
+        font-size: clamp(2.6rem, 7vw, 4.2rem);
+        line-height: 1.05;
+        margin: 18px 0 14px;
+        letter-spacing: -0.02em;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 18px;
+      }
+      .chip {
+        border: 1px solid var(--line);
+        background: var(--bg2);
+        border-radius: 8px;
+        padding: 3px 11px;
+        font-size: 0.82rem;
+        color: var(--mute);
+      }
+      .lead {
+        color: var(--mute);
+        max-width: 560px;
+      }
+      .btns {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 26px 0;
+      }
+      .btn {
+        padding: 11px 22px;
+        border-radius: 10px;
+        font-weight: 600;
+        font-size: 0.95rem;
+        border: 1px solid var(--line);
+        transition: 0.2s;
+        cursor: pointer;
+        background: none;
+        color: var(--text);
+        font-family: inherit;
+      }
+      .btn.p {
+        background: var(--acc);
+        border-color: var(--acc);
+        color: #fff;
+      }
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+      .stats {
+        display: flex;
+        gap: 34px;
+        margin-top: 8px;
+      }
+      .stats b {
+        font-size: 1.9rem;
+        display: block;
+      }
+      .stats small {
+        color: var(--mute);
+      }
+      .code {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        overflow: hidden;
+        box-shadow: 0 20px 50px -20px #0008;
+      }
+      .code .bar {
+        display: flex;
+        gap: 7px;
+        align-items: center;
+        padding: 11px 14px;
+        border-bottom: 1px solid var(--line);
+        background: var(--bg2);
+        font-size: 0.8rem;
+        color: var(--mute);
+      }
+      .code .bar i {
+        width: 11px;
+        height: 11px;
+        border-radius: 50%;
+        background: #ff5f57;
+      }
+      .code .bar i:nth-child(2) {
+        background: #febc2e;
+      }
+      .code .bar i:nth-child(3) {
+        background: #28c840;
+      }
+      .code pre {
+        padding: 18px;
+        font-size: 0.88rem;
+        line-height: 1.8;
+        overflow-x: auto;
+        color: var(--text);
+      }
+      .k {
+        color: var(--acc);
+      }
+      .s {
+        color: var(--acc2);
+      }
+      .c {
+        color: var(--mute);
+      }
+      .floats {
+        display: flex;
+        gap: 10px;
+        padding: 0 18px 16px;
+        flex-wrap: wrap;
+      }
+      .pill {
+        font-size: 0.78rem;
+        padding: 4px 12px;
+        border-radius: 99px;
+        background: var(--bg2);
+        border: 1px solid var(--line);
+        color: var(--mute);
+      }
+      .stack {
+        border-block: 1px solid var(--line);
+        padding: 26px 0;
+      }
+      .stack .wrap {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+      }
+      .stack strong {
+        margin-right: 10px;
+      }
+      .about {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 36px;
+      }
+      .facts {
+        display: grid;
+        gap: 14px;
+      }
+      .fact {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        padding: 16px 20px;
+      }
+      .fact small {
+        color: var(--mute);
+        display: block;
+      }
+      .tl {
+        border-left: 2px solid var(--line);
+        margin-left: 6px;
+        display: grid;
+        gap: 30px;
+      }
+      .job {
+        padding-left: 26px;
+        position: relative;
+      }
+      .job::before {
+        content: "";
+        position: absolute;
+        left: -7px;
+        top: 7px;
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background: var(--acc);
+        border: 3px solid var(--bg);
+      }
+      .job h3 {
+        font-size: 1.15rem;
+      }
+      .job .role {
+        color: var(--acc);
+        font-weight: 600;
+      }
+      .job .when {
+        color: var(--mute);
+        font-size: 0.88rem;
+      }
+      .job ul {
+        margin: 10px 0 0 18px;
+        color: var(--mute);
+      }
+      .job li {
+        margin-bottom: 4px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 20px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        padding: 24px;
+        transition: 0.2s;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .card:hover {
+        border-color: var(--acc);
+        transform: translateY(-3px);
+      }
+      .card h3 {
+        font-size: 1.1rem;
+      }
+      .card p {
+        color: var(--mute);
+        font-size: 0.95rem;
+        flex: 1;
+      }
+      .ico {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        background: var(--bg2);
+        display: grid;
+        place-items: center;
+        color: var(--acc);
+        font-weight: 700;
+      }
+      .fw {
+        font-size: 0.78rem;
+        color: var(--acc2);
+        font-weight: 600;
+      }
+      .tags {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+      .tags span {
+        font-size: 0.75rem;
+        color: var(--mute);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 2px 9px;
+      }
+      .card a.v {
+        color: var(--acc);
+        font-weight: 600;
+        font-size: 0.9rem;
+      }
+      .contact {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 36px;
+      }
+      .info {
+        display: grid;
+        gap: 12px;
+        margin-bottom: 18px;
+      }
+      .info a,
+      .info div {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        padding: 14px 18px;
+      }
+      .info b {
+        display: block;
+        font-size: 0.85rem;
+        color: var(--mute);
+        font-weight: 500;
+      }
+      iframe {
+        width: 100%;
+        height: 220px;
+        border: 0;
+        border-radius: var(--r);
+        filter: grayscale(0.3);
+      }
+      form {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        padding: 26px;
+        display: grid;
+        gap: 14px;
+        align-content: start;
+      }
+      label {
+        font-size: 0.85rem;
+        color: var(--mute);
+        display: grid;
+        gap: 6px;
+      }
+      input,
+      textarea {
+        font: inherit;
+        background: var(--bg);
+        color: var(--text);
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        padding: 10px 12px;
+        width: 100%;
+      }
+      input:focus,
+      textarea:focus,
+      .btn:focus-visible,
+      a:focus-visible {
+        outline: 2px solid var(--acc);
+        outline-offset: 2px;
+      }
+      textarea {
+        min-height: 110px;
+        resize: vertical;
+      }
+      #msg {
+        font-size: 0.9rem;
+        color: var(--acc2);
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 30px 0;
+        color: var(--mute);
+        font-size: 0.9rem;
+      }
+      footer .wrap {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      footer nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+      }
+      /* ===== animations & effects ===== */
+      .bgfx {
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        overflow: hidden;
+      }
+      .bgfx::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(var(--line) 1px, transparent 1px),
+          linear-gradient(90deg, var(--line) 1px, transparent 1px);
+        background-size: 56px 56px;
+        opacity: 0.3;
+        -webkit-mask-image: radial-gradient(
+          ellipse at 55% 25%,
+          #000 15%,
+          transparent 72%
+        );
+        mask-image: radial-gradient(
+          ellipse at 55% 25%,
+          #000 15%,
+          transparent 72%
+        );
+      }
+      .bgfx i {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(90px);
+        opacity: 0.32;
+        animation: drift 18s ease-in-out infinite alternate;
+      }
+      .bgfx i:nth-child(1) {
+        width: 420px;
+        height: 420px;
+        background: #4f6bff;
+        top: -120px;
+        right: 8%;
+      }
+      .bgfx i:nth-child(2) {
+        width: 360px;
+        height: 360px;
+        background: #14d9b0;
+        bottom: -120px;
+        left: 22%;
+        animation-delay: -7s;
+      }
+      :root[data-theme="light"] .bgfx i {
+        opacity: 0.16;
+      }
+      @keyframes drift {
+        to {
+          transform: translate(70px, 45px) scale(1.18);
+        }
+      }
+      #bar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 3px;
+        width: 0;
+        z-index: 50;
+        background: linear-gradient(90deg, var(--acc), var(--acc2));
+      }
+      .alt {
+        background: color-mix(in srgb, var(--bg2) 70%, transparent);
+      }
+      .stack {
+        background: color-mix(in srgb, var(--bg2) 70%, transparent);
+      }
+      h1 {
+        font-size: clamp(3rem, 9vw, 5.2rem);
+        line-height: 0.98;
+      }
+      .grad {
+        background: linear-gradient(90deg, #4f8cff, #3ddbb0, #4f8cff);
+        background-size: 200% 100%;
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        animation: flow 5s linear infinite;
+      }
+      @keyframes flow {
+        to {
+          background-position: -200% 0;
+        }
+      }
+      .type {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        font-size: clamp(1.05rem, 2.6vw, 1.5rem);
+        margin: 0 0 20px;
+        min-height: 2rem;
+      }
+      .type .ln {
+        width: 48px;
+        height: 2px;
+        background: var(--acc);
+        flex: none;
+      }
+      .cur {
+        color: var(--acc2);
+        animation: blink 1s steps(1) infinite;
+      }
+      @keyframes blink {
+        50% {
+          opacity: 0;
+        }
+      }
+      .badge .dot {
+        animation: ping 2s infinite;
+      }
+      @keyframes ping {
+        0% {
+          box-shadow: 0 0 0 0 color-mix(in srgb, var(--acc2) 60%, transparent);
+        }
+        100% {
+          box-shadow: 0 0 0 10px transparent;
+        }
+      }
+      .chip {
+        transition: 0.2s;
+      }
+      .chip:hover {
+        color: var(--text);
+        border-color: var(--acc);
+        transform: translateY(-3px);
+        box-shadow: 0 8px 18px -10px var(--acc);
+      }
+      .btn {
+        position: relative;
+        overflow: hidden;
+        isolation: isolate;
+      }
+      .btn::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        background: linear-gradient(
+          110deg,
+          transparent 30%,
+          #ffffff55 50%,
+          transparent 70%
+        );
+        transform: translateX(-120%);
+        transition: transform 0.6s;
+      }
+      .btn:hover::after {
+        transform: translateX(120%);
+      }
+      .btn.p {
+        background: linear-gradient(135deg, #5b7cff, #8b5cf6);
+        border-color: transparent;
+        color: #fff;
+        box-shadow: 0 10px 28px -10px #6c5cff;
+      }
+      .btn.p:hover {
+        box-shadow: 0 16px 36px -8px #7c6cff;
+        transform: translateY(-3px);
+      }
+      .btn:not(.p):hover {
+        border-color: var(--acc);
+        background: var(--card);
+        box-shadow: 0 10px 26px -12px var(--acc);
+      }
+      .btn:active {
+        transform: scale(0.96);
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0;
+        max-width: 520px;
+        margin-top: 8px;
+        padding: 18px 0;
+        text-align: center;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        transition: 0.3s;
+      }
+      .stats:hover {
+        border-color: var(--acc);
+        box-shadow: 0 14px 34px -18px var(--acc);
+      }
+      .stats > div + div {
+        border-left: 1px solid var(--line);
+      }
+      .stats b {
+        background: linear-gradient(135deg, var(--text), var(--acc));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      .stats small {
+        font-size: 0.72rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+      .code {
+        animation: floaty 7s ease-in-out infinite;
+      }
+      .code:hover {
+        animation-play-state: paused;
+      }
+      @keyframes floaty {
+        0%,
+        100% {
+          transform: perspective(1100px) rotateY(var(--ry, -9deg))
+            rotateX(var(--rx, 4deg)) translateY(0);
+        }
+        50% {
+          transform: perspective(1100px) rotateY(var(--ry, -9deg))
+            rotateX(var(--rx, 4deg)) translateY(-14px);
+        }
+      }
+      .pill {
+        animation: bob 4s ease-in-out infinite;
+      }
+      .pill:nth-child(2) {
+        animation-delay: -1s;
+      }
+      .pill:nth-child(3) {
+        animation-delay: -2s;
+      }
+      .pill:nth-child(4) {
+        animation-delay: -3s;
+      }
+      @keyframes bob {
+        50% {
+          transform: translateY(-6px);
+        }
+      }
+      .ib svg {
+        transition: transform 0.25s;
+      }
+      .ib:hover svg {
+        transform: scale(1.2) rotate(-8deg);
+      }
+      h2::after {
+        content: "";
+        display: block;
+        width: 0;
+        height: 4px;
+        border-radius: 4px;
+        margin-top: 10px;
+        background: linear-gradient(90deg, var(--acc), var(--acc2));
+        transition: width 0.9s 0.3s;
+      }
+      h2.in::after {
+        width: 64px;
+      }
+      .rv {
+        opacity: 0;
+        transform: translateY(28px);
+        transition:
+          opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0s),
+          transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0s);
+      }
+      .rv.in {
+        opacity: 1;
+        transform: none;
+      }
+      .card {
+        position: relative;
+        overflow: hidden;
+      }
+      .card > * {
+        position: relative;
+      }
+      .card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          260px circle at var(--mx, 50%) var(--my, 50%),
+          color-mix(in srgb, var(--acc) 24%, transparent),
+          transparent 62%
+        );
+        opacity: 0;
+        transition: opacity 0.3s;
+        pointer-events: none;
+      }
+      .card:hover {
+        box-shadow: 0 18px 40px -22px var(--acc);
+      }
+      .card:hover::before {
+        opacity: 1;
+      }
+      .ico {
+        transition: 0.3s;
+      }
+      .card:hover .ico {
+        background: var(--acc);
+        color: #fff;
+        transform: rotate(-8deg) scale(1.1);
+      }
+      .tags span {
+        transition: 0.2s;
+      }
+      .tags span:hover {
+        color: var(--acc2);
+        border-color: var(--acc2);
+      }
+      .card a.v {
+        transition: 0.2s;
+        align-self: flex-start;
+      }
+      .card a.v:hover {
+        padding-left: 8px;
+        color: var(--acc2);
+      }
+      .fact {
+        transition: 0.25s;
+      }
+      .fact:hover {
+        border-color: var(--acc);
+        transform: translateX(6px);
+      }
+      .job {
+        transition: 0.25s;
+      }
+      .job:hover {
+        transform: translateX(6px);
+      }
+      .job::before {
+        transition: box-shadow 0.3s;
+      }
+      .job:hover::before {
+        box-shadow: 0 0 0 7px color-mix(in srgb, var(--acc) 30%, transparent);
+      }
+      .job:first-child::before {
+        animation: ping2 2s infinite;
+      }
+      @keyframes ping2 {
+        0% {
+          box-shadow: 0 0 0 0 color-mix(in srgb, var(--acc) 55%, transparent);
+        }
+        100% {
+          box-shadow: 0 0 0 12px transparent;
+        }
+      }
+      .info a,
+      .info div {
+        transition: 0.25s;
+      }
+      .info a:hover {
+        border-color: var(--acc);
+        transform: translateY(-3px);
+      }
+      input,
+      textarea {
+        transition: 0.2s;
+      }
+      input:focus,
+      textarea:focus {
+        border-color: var(--acc);
+        box-shadow: 0 0 0 4px color-mix(in srgb, var(--acc) 20%, transparent);
+      }
+      footer nav a {
+        transition: 0.2s;
+      }
+      footer nav a:hover {
+        color: var(--acc);
+      }
+      @media (min-width: 861px) and (max-height: 860px) {
+        #side {
+          --w: 48px;
+        }
+      }
+      @media (min-width: 861px) and (max-height: 700px) {
+        #side {
+          --w: 40px;
+        }
+        .ib svg {
+          width: 19px;
+          height: 19px;
+        }
+        .soc .ib svg {
+          width: 17px;
+          height: 17px;
+        }
+      }
+      @media (max-width: 1100px) {
+        .hero,
+        .about,
+        .contact {
+          grid-template-columns: 1fr;
+        }
+        .code {
+          --ry: 0deg;
+          --rx: 0deg;
+        }
+      }
+      @media (max-width: 860px) {
+        html {
+          scroll-padding-top: 64px;
+        }
+        .topbar {
+          display: flex;
+          position: fixed;
+          top: 0;
+          left: 0;
+          right: 0;
+          height: 56px;
+          z-index: 20;
+          align-items: center;
+          justify-content: space-between;
+          padding: 0 16px;
+          background: var(--bg2);
+          border-bottom: 1px solid var(--line);
+        }
+        #burger {
+          display: block;
+          background: none;
+          border: 1px solid var(--line);
+          color: var(--text);
+          border-radius: 8px;
+          padding: 6px 12px;
+          font-size: 1.1rem;
+          cursor: pointer;
+        }
+        #side {
+          width: min(270px, 82vw);
+          align-items: stretch;
+          gap: 16px;
+          padding: 18px 16px;
+          overflow-y: auto;
+          transform: translateX(-100%);
+          visibility: hidden;
+          transition:
+            transform 0.25s,
+            visibility 0.25s;
+        }
+        #side.open {
+          transform: none;
+          visibility: visible;
+        }
+        .sy {
+          align-self: flex-start;
+        }
+        .ib,
+        .soc .ib {
+          width: auto;
+          height: 40px;
+          justify-content: flex-start;
+          padding: 0 16px;
+        }
+        .lb {
+          display: inline;
+        }
+        #menu {
+          gap: 4px;
+        }
+        .soc {
+          gap: 2px;
+        }
+        .soc {
+          width: auto;
+          justify-items: stretch;
+        }
+        #menu a.on::before {
+          left: -17px;
+        }
+        #overlay.show {
+          display: block;
+          position: fixed;
+          inset: 0;
+          background: #0009;
+          z-index: 25;
+        }
+        main,
+        footer {
+          margin-left: 0;
+        }
+        main {
+          padding-top: 56px;
+        }
+        .hero {
+          padding-top: 40px;
+        }
+        section {
+          padding: 56px 0;
+        }
+        .stats b {
+          font-size: 1.5rem;
+        }
+        .bgfx i {
+          width: 240px !important;
+          height: 240px !important;
+        }
+        .btns .btn {
+          flex: 1 1 140px;
+          text-align: center;
+        }
+        .type .ln {
+          width: 28px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          transition: none !important;
+          animation: none !important;
+          scroll-behavior: auto !important;
+        }
+        .rv {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bgfx" aria-hidden="true"><i></i><i></i></div>
+    <div id="bar"></div>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-home" viewBox="0 0 24 24">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+        <polyline points="9 22 9 12 15 12 15 22" />
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+        <circle cx="12" cy="7" r="4" />
+      </symbol>
+      <symbol id="i-work" viewBox="0 0 24 24">
+        <rect x="2" y="7" width="20" height="14" rx="2" />
+        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+      </symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="7" height="7" />
+        <rect x="14" y="3" width="7" height="7" />
+        <rect x="14" y="14" width="7" height="7" />
+        <rect x="3" y="14" width="7" height="7" />
+      </symbol>
+      <symbol id="i-layout" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="2" />
+        <line x1="3" y1="9" x2="21" y2="9" />
+        <line x1="9" y1="21" x2="9" y2="9" />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <path
+          d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+        />
+        <polyline points="22,6 12,13 2,6" />
+      </symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="5" />
+        <line x1="12" y1="1" x2="12" y2="3" />
+        <line x1="12" y1="21" x2="12" y2="23" />
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+        <line x1="1" y1="12" x2="3" y2="12" />
+        <line x1="21" y1="12" x2="23" y2="12" />
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+      </symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+      </symbol>
+      <symbol id="i-fb" viewBox="0 0 24 24">
+        <path
+          d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+        />
+      </symbol>
+      <symbol id="i-ig" viewBox="0 0 24 24">
+        <rect x="2" y="2" width="20" height="20" rx="5" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 24 24">
+        <path d="M4 4l16 16M20 4L4 20" />
+      </symbol>
+      <symbol id="i-in" viewBox="0 0 24 24">
+        <path
+          d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+        />
+        <rect x="2" y="9" width="4" height="12" />
+        <circle cx="4" cy="4" r="2" />
+      </symbol>
+    </svg>
+    <div class="topbar">
+      <a class="sy" href="#home" aria-label="Home">SY</a
+      ><button
+        id="burger"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="side"
+      >
+        ☰
+      </button>
+    </div>
+    <div id="overlay"></div>
+    <aside id="side" aria-label="Main menu">
+      <a class="sy" href="#home" aria-label="Home">SY</a>
+      <ul id="menu">
+        <li>
+          <a class="ib" href="#home" title="Home"
+            ><svg aria-hidden="true"><use href="#i-home" /></svg
+            ><span class="lb">Home</span></a
+          >
+        </li>
+        <li>
+          <a class="ib" href="#about" title="About"
+            ><svg aria-hidden="true"><use href="#i-user" /></svg
+            ><span class="lb">About</span></a
+          >
+        </li>
+        <li>
+          <a class="ib" href="#experience" title="Experience"
+            ><svg aria-hidden="true"><use href="#i-work" /></svg
+            ><span class="lb">Experience</span></a
+          >
+        </li>
+        <li>
+          <a class="ib" href="#services" title="Services"
+            ><svg aria-hidden="true"><use href="#i-grid" /></svg
+            ><span class="lb">Services</span></a
+          >
+        </li>
+        <li>
+          <a class="ib" href="#portfolio" title="Projects"
+            ><svg aria-hidden="true"><use href="#i-layout" /></svg
+            ><span class="lb">Projects</span></a
+          >
+        </li>
+        <li>
+          <a class="ib" href="#contact" title="Contact"
+            ><svg aria-hidden="true"><use href="#i-mail" /></svg
+            ><span class="lb">Contact</span></a
+          >
+        </li>
+      </ul>
+      <div class="soc">
+        <button
+          class="ib"
+          id="theme"
+          type="button"
+          title="Toggle theme"
+          aria-label="Toggle theme"
+        >
+          <svg aria-hidden="true"><use href="#i-sun" /></svg
+          ><span class="lb">Theme</span>
+        </button>
+        <a
+          class="ib"
+          href="https://www.facebook.com/shyammilan.yadav.50/"
+          title="Facebook"
+          target="_blank"
+          rel="noopener"
+          ><svg aria-hidden="true"><use href="#i-fb" /></svg
+          ><span class="lb">Facebook</span></a
+        ><a
+          class="ib"
+          href="https://www.instagram.com/mr.shyam_97/"
+          title="Instagram"
+          target="_blank"
+          rel="noopener"
+          ><svg aria-hidden="true"><use href="#i-ig" /></svg
+          ><span class="lb">Instagram</span></a
+        ><a
+          class="ib"
+          href="https://twitter.com/shyam_9616"
+          title="Twitter"
+          target="_blank"
+          rel="noopener"
+          ><svg aria-hidden="true"><use href="#i-x" /></svg
+          ><span class="lb">Twitter</span></a
+        ><a
+          class="ib"
+          href="https://www.linkedin.com/in/shyam-yadav-371420221/"
+          title="LinkedIn"
+          target="_blank"
+          rel="noopener"
+          ><svg aria-hidden="true"><use href="#i-in" /></svg
+          ><span class="lb">LinkedIn</span></a
+        >
+      </div>
+    </aside>
+
+    <main>
+      <div class="wrap" id="home">
+        <div class="hero">
+          <div>
+            <span class="badge"
+              ><i class="dot"></i>Available for Opportunities</span
+            >
+            <h1>Sonu<br /><span class="grad">Yadav</span></h1>
+            <div class="type">
+              <span class="ln"></span
+              ><span class="mono"
+                ><span id="typed">Backend Engineer</span
+                ><b class="cur">_</b></span
+              >
+            </div>
+            <div class="chips">
+              <span class="chip">Core PHP</span><span class="chip">Laravel</span
+              ><span class="chip">CodeIgniter</span
+              ><span class="chip">MySQL / PostgreSQL</span
+              ><span class="chip">REST APIs</span>
+            </div>
+            <p class="lead">
+              Software Developer with 1+ years of experience building and
+              maintaining web applications using Core PHP, Laravel, and
+              CodeIgniter. Delivered ERP, CMS, education, healthcare, and
+              fintech solutions — including role-based dashboards, REST API
+              integrations, payment and SMS gateways, and secure authentication.
+            </p>
+            <div class="btns">
+              <a class="btn p" href="#contact">Hire Me</a>
+              <a class="btn" href="assets/shyam_resume.pdf" download
+                >Download CV</a
+              >
+              <a class="btn" href="#portfolio">View Work</a>
+            </div>
+            <div class="stats">
+              <div>
+                <b><span data-to="1">0</span>+</b><small>Years Exp.</small>
+              </div>
+              <div>
+                <b><span data-to="1">0</span></b
+                ><small>Companies</small>
+              </div>
+              <div>
+                <b><span data-to="10">0</span>+</b><small>Clients</small>
+              </div>
+            </div>
+          </div>
+          <div class="code" aria-hidden="true">
+            <div class="bar">
+              <i></i><i></i><i></i
+              ><span class="mono" style="margin-left: 8px">developer.php</span>
+            </div>
+            <pre class="mono"><span class="k">class</span> Developer {
+  $role = <span class="s">'Backend Engineer'</span>;
+  $stack = [<span class="s">'PHP'</span>, <span class="s">'Laravel'</span>];
+
+  <span class="k">function</span> build() {
+    <span class="k">return</span> <span class="s">'reliable software'</span>;
+  }
+}</pre>
+            <div class="floats">
+              <span class="pill">Crafting dependable web apps</span
+              ><span class="pill">Open to work</span
+              ><span class="pill">PHP / Laravel</span
+              ><span class="pill">APIs / Integrations</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div class="wrap">
+          <strong>Core Technical Stack</strong>
+          <span class="chip">Core PHP</span><span class="chip">Laravel</span
+          ><span class="chip">CodeIgniter</span><span class="chip">MySQL</span
+          ><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span
+          ><span class="chip">RESTful APIs</span><span class="chip">RBAC</span
+          ><span class="chip">Docker</span><span class="chip">AWS EC2/S3</span
+          ><span class="chip">Redis</span><span class="chip">Git/GitHub</span
+          ><span class="chip">JavaScript</span><span class="chip">jQuery</span
+          ><span class="chip">Bootstrap</span><span class="chip">AJAX</span
+          ><span class="chip">Razorpay</span><span class="chip">Stripe</span>
+        </div>
+      </div>
+
+      <section id="about">
+        <div class="wrap about">
+          <div>
+            <span class="tag">About Me</span>
+            <h2>Who I Am</h2>
+            <p class="sub" style="margin: 0">
+              Experienced in backend feature development, database operations,
+              troubleshooting, and collaborating with stakeholders to deliver
+              maintainable application workflows. Passionate about writing
+              clean, efficient code and solving complex problems across diverse
+              industries.
+            </p>
+          </div>
+          <div class="facts">
+            <div class="fact">
+              <b>Bachelor of Computer Applications (BCA)</b
+              ><small>JS University, Shikohabad</small>
+            </div>
+            <div class="fact"><small>Graduation</small><b>2022 – 2025</b></div>
+            <div class="fact">
+              <small>Location</small
+              ><b>Sector 15, Noida, Uttar Pradesh, India</b>
+            </div>
+            <div class="fact">
+              <small>Languages</small><b>Hindi, English</b>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="alt">
+        <div class="wrap">
+          <span class="tag">Career</span>
+          <h2>Professional Experience</h2>
+          <p class="sub">
+            1+ years delivering production-grade web applications across
+            fintech, healthcare, publishing, and education sectors.
+          </p>
+          <div class="tl">
+            <div class="job">
+              <h3>TUK Publications</h3>
+              <div class="role">Sr. Software Engineer</div>
+              <div class="when">Feb 2025 – Present</div>
+              <ul>
+                <li>
+                  Developed and maintained PHP, Laravel, and CodeIgniter
+                  applications supporting digital publishing and education
+                  workflows.
+                </li>
+                <li>
+                  Built CMS modules and role-based dashboards for content, user,
+                  and administrative management.
+                </li>
+                <li>
+                  Integrated REST APIs, payment gateways, and SMS services to
+                  connect web applications with external systems.
+                </li>
+                <li>
+                  Implemented Google authentication and access controls;
+                  collaborated with stakeholders to deliver requirements-driven
+                  features.
+                </li>
+              </ul>
+            </div>
+            <div class="job">
+              <h3>InfraHealth India Pvt. Ltd.</h3>
+              <div class="role">Software Engineer</div>
+              <div class="when">Jul 2023 – Dec 2024</div>
+              <ul>
+                <li>
+                  Developed and supported healthcare web applications for
+                  hospital and clinical operations.
+                </li>
+                <li>
+                  Built Hospital Management System (HMS) modules for patient
+                  management, billing, and appointment workflows.
+                </li>
+                <li>
+                  Implemented PHP backend functionality, database operations,
+                  and REST API integrations for healthcare workflows.
+                </li>
+                <li>
+                  Worked with cross-functional teams to troubleshoot issues and
+                  improve data accuracy, performance, and application
+                  reliability.
+                </li>
+              </ul>
+            </div>
+            <div class="job">
+              <h3>Akonto Payment Solutions Pvt. Ltd.</h3>
+              <div class="role">Jr. Software Engineer</div>
+              <div class="when">Nov 2021 – Jul 2023</div>
+              <ul>
+                <li>
+                  Contributed to the development and maintenance of PHP-based
+                  fintech and payment-processing applications.
+                </li>
+                <li>
+                  Implemented backend features and integrated payment gateways
+                  and transaction APIs.
+                </li>
+                <li>
+                  Supported secure transaction handling, validation, error
+                  handling, and performance optimization.
+                </li>
+                <li>
+                  Collaborated on testing, debugging, deployments, and
+                  security-compliance activities.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services">
+        <div class="wrap">
+          <span class="tag">What I Offer</span>
+          <h2>My Services</h2>
+          <p class="sub">
+            End-to-end backend engineering from database architecture to cloud
+            deployment.
+          </p>
+          <div class="grid">
+            <div class="card">
+              <div class="ico">&lt;/&gt;</div>
+              <h3>Backend Development</h3>
+              <p>
+                Robust server-side applications using Core PHP, Laravel, and
+                CodeIgniter with clean MVC architecture.
+              </p>
+            </div>
+            <div class="card">
+              <div class="ico">{ }</div>
+              <h3>API Integration</h3>
+              <p>
+                RESTful API design and third-party integrations including
+                Razorpay, Stripe, SMS gateways, and Google APIs.
+              </p>
+            </div>
+            <div class="card">
+              <div class="ico">🔒</div>
+              <h3>Auth &amp; Security</h3>
+              <p>
+                Role-based access control (RBAC), secure authentication, Google
+                OAuth, and transaction validation.
+              </p>
+            </div>
+            <div class="card">
+              <div class="ico">DB</div>
+              <h3>Database Design</h3>
+              <p>
+                Efficient schema design and optimized queries across MySQL,
+                PostgreSQL, and MongoDB for high-performance apps.
+              </p>
+            </div>
+            <div class="card">
+              <div class="ico">▦</div>
+              <h3>CMS &amp; ERP Development</h3>
+              <p>
+                Custom CMS platforms and ERP dashboards tailored for education,
+                healthcare, publishing, and fintech sectors.
+              </p>
+            </div>
+            <div class="card">
+              <div class="ico">☁</div>
+              <h3>Cloud &amp; DevOps</h3>
+              <p>
+                Deployment pipelines using Docker containers and AWS services
+                (EC2, S3, RDS) with Redis caching.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="alt">
+        <div class="wrap">
+          <span class="tag">Portfolio</span>
+          <h2>Featured Projects</h2>
+          <p class="sub">
+            Real-world production applications across diverse industries — each
+            solving complex business problems.
+          </p>
+          <div class="grid">
+            <div class="card">
+              <span class="fw">CodeIgniter</span>
+              <h3>Time 2 Growmedia</h3>
+              <p>
+                Event-management website with online booking and promotional
+                features. Secure CMS for events, bookings, users, and content.
+              </p>
+              <div class="tags">
+                <span>CodeIgniter</span><span>CMS</span
+                ><span>Event Management</span>
+              </div>
+              <a
+                class="v"
+                href="https://time2growmedia.com"
+                target="_blank"
+                rel="noopener"
+                >Visit ↗</a
+              >
+            </div>
+            <div class="card">
+              <span class="fw">CodeIgniter</span>
+              <h3>ERP – Majestic Business Park</h3>
+              <p>
+                ERP dashboard for tenants, office spaces, and rental operations
+                with role-based authentication and invoice generation.
+              </p>
+              <div class="tags">
+                <span>CodeIgniter</span><span>ERP</span><span>RBAC</span>
+              </div>
+              <a
+                class="v"
+                href="https://erp.majesticbusinesspark.com"
+                target="_blank"
+                rel="noopener"
+                >Visit ↗</a
+              >
+            </div>
+            <div class="card">
+              <span class="fw">Laravel</span>
+              <h3>ColorJet Group</h3>
+              <p>
+                Laravel admin console for printer products, customer inquiries,
+                sales operations, product listings, pricing, and inventory
+                tracking.
+              </p>
+              <div class="tags">
+                <span>Laravel</span><span>Admin Panel</span
+                ><span>Inventory</span>
+              </div>
+              <a
+                class="v"
+                href="https://colorjetgroup.com"
+                target="_blank"
+                rel="noopener"
+                >Visit ↗</a
+              >
+            </div>
+            <div class="card">
+              <span class="fw">CodeIgniter</span>
+              <h3>Martinus Education</h3>
+              <p>
+                Educational website with course listings, admissions, student
+                resources, and backend modules for content and user management.
+              </p>
+              <div class="tags">
+                <span>CodeIgniter</span><span>Education</span><span>CMS</span>
+              </div>
+              <a
+                class="v"
+                href="https://martinus.edu"
+                target="_blank"
+                rel="noopener"
+                >Visit ↗</a
+              >
+            </div>
+            <div class="card">
+              <span class="fw">CodeIgniter</span>
+              <h3>TUK Publications</h3>
+              <p>
+                Education management system with administrator, student, and
+                teacher role-based dashboards and academic content workflows.
+              </p>
+              <div class="tags">
+                <span>CodeIgniter</span><span>RBAC</span><span>Education</span>
+              </div>
+              <a
+                class="v"
+                href="https://tukpublications.com"
+                target="_blank"
+                rel="noopener"
+                >Visit ↗</a
+              >
+            </div>
+            <div class="card">
+              <span class="fw">CodeIgniter</span>
+              <h3>KLI School</h3>
+              <p>
+                School management system with dashboards for administrators,
+                teachers, and students including records and operational
+                workflows.
+              </p>
+              <div class="tags">
+                <span>CodeIgniter</span><span>School Management</span>
+              </div>
+              <a
+                class="v"
+                href="https://klischool.com"
+                target="_blank"
+                rel="noopener"
+                >Visit ↗</a
+              >
+            </div>
+            <div class="card">
+              <span class="fw">CodeIgniter</span>
+              <h3>UBank Connect</h3>
+              <p>
+                Banking platform backend with secure authentication, user
+                management, transactions, and core banking workflow modules.
+              </p>
+              <div class="tags">
+                <span>CodeIgniter</span><span>Fintech</span><span>Banking</span>
+              </div>
+              <a
+                class="v"
+                href="https://ubankconnect.com"
+                target="_blank"
+                rel="noopener"
+                >Visit ↗</a
+              >
+            </div>
+            <div class="card">
+              <span class="fw">CodeIgniter</span>
+              <h3>Enjerry</h3>
+              <p>
+                Freelance job portal with role-based sign-ins for administrators
+                and contractors, job management, and application workflows.
+              </p>
+              <div class="tags">
+                <span>CodeIgniter</span><span>Job Portal</span><span>RBAC</span>
+              </div>
+              <a
+                class="v"
+                href="https://enjerry.com"
+                target="_blank"
+                rel="noopener"
+                >Visit ↗</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="wrap">
+          <span class="tag">Get in touch</span>
+          <h2>Let’s Connect</h2>
+          <p class="sub">
+            Have an idea, opportunity, or question? Send a note and let’s start
+            a conversation. I usually reply within 24 hours.
+          </p>
+          <div class="contact">
+            <div>
+              <div class="info">
+                <a href="tel:+917318385654"><b>Phone</b>+91 7318385654</a>
+                <a href="mailto:sonucode.net@gmail.com"
+                  ><b>Email</b>sonucode.net@gmail.com</a
+                >
+                <div><b>Location</b>Sector 15, Noida, Uttar Pradesh, India</div>
+              </div>
+              <iframe
+                title="Map"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.990538015637!2d77.37673801500891!3d28.630045682418817!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ceff8864e0cf1%3A0xa20290bf75099ebd!2sBSI%20Business%20Park%20H15!5e0!3m2!1sen!2sin!4v1677239001686!5m2!1sen!2sin"
+              ></iframe>
+            </div>
+            <form id="f">
+              <h3>Send a message</h3>
+              <p style="color: var(--mute); font-size: 0.92rem">
+                Share a little about what you have in mind.
+              </p>
+              <label>Name<input name="name" required /></label>
+              <label>Email<input type="email" name="email" required /></label>
+              <label>Phone (optional)<input name="phone" type="tel" /></label>
+              <label>Subject<input name="subject" required /></label>
+              <label
+                >Message<textarea name="message" required></textarea>
+              </label>
+              <button class="btn p" type="submit">Send Message</button>
+              <div id="msg" role="status"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Sonu Yadav. All rights reserved.</span>
+        <nav>
+          <a href="#home">Home</a><a href="#about">About</a
+          ><a href="#experience">Experience</a><a href="#portfolio">Projects</a
+          ><a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      // mobile menu
+      const menu = document.getElementById("menu"),
+        side = document.getElementById("side"),
+        burger = document.getElementById("burger"),
+        ov = document.getElementById("overlay");
+      const setNav = (o) => {
+        side.classList.toggle("open", o);
+        ov.classList.toggle("show", o);
+        burger.setAttribute("aria-expanded", o);
+      };
+      burger.onclick = () => setNav(!side.classList.contains("open"));
+      ov.onclick = () => setNav(false);
+      side.addEventListener("click", (e) => {
+        if (e.target.closest("a")) setNav(false);
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") setNav(false);
+      });
+      // theme toggle
+      const root = document.documentElement,
+        tb = document.getElementById("theme");
+      const applyTheme = (t) => {
+        root.dataset.theme = t;
+        tb.querySelector("use").setAttribute(
+          "href",
+          t === "light" ? "#i-moon" : "#i-sun",
+        );
+      };
+      let th = "dark";
+      try {
+        th = localStorage.getItem("theme") || "dark";
+      } catch (e) {}
+      applyTheme(th);
+      tb.onclick = () => {
+        th = th === "dark" ? "light" : "dark";
+        applyTheme(th);
+        try {
+          localStorage.setItem("theme", th);
+        } catch (e) {}
+      };
+      // active link on scroll
+      const links = [...menu.querySelectorAll("a")];
+      const io = new IntersectionObserver(
+        (es) =>
+          es.forEach((e) => {
+            if (e.isIntersecting) {
+              links.forEach((l) =>
+                l.classList.toggle(
+                  "on",
+                  l.getAttribute("href") === "#" + e.target.id,
+                ),
+              );
+            }
+          }),
+        { rootMargin: "-40% 0px -55% 0px" },
+      );
+      document
+        .querySelectorAll("#home,section[id]")
+        .forEach((s) => io.observe(s));
+      // scroll reveal (staggered)
+      const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const rvEls = document.querySelectorAll(
+        "section h2,section .tag,.sub,.card,.job,.fact,.info>*,form,iframe,.stats,.stack .wrap",
+      );
+      if (!reduce) {
+        const rio = new IntersectionObserver(
+          (es) =>
+            es.forEach((e) => {
+              if (!e.isIntersecting) return;
+              const el = e.target;
+              el.classList.add("in");
+              rio.unobserve(el);
+              setTimeout(() => el.classList.remove("rv"), 1300);
+            }),
+          { threshold: 0.12 },
+        );
+        rvEls.forEach((el) => {
+          const i = [...el.parentNode.children].indexOf(el);
+          el.style.setProperty("--d", Math.min(i, 7) * 0.08 + "s");
+          el.classList.add("rv");
+          rio.observe(el);
+        });
+      } else {
+        rvEls.forEach((el) => el.classList.add("in"));
+      }
+      // counters (run when visible)
+      const cio = new IntersectionObserver(
+        (es) =>
+          es.forEach((e) => {
+            if (!e.isIntersecting) return;
+            cio.unobserve(e.target);
+            e.target.querySelectorAll("[data-to]").forEach((el) => {
+              const to = +el.dataset.to,
+                t0 = performance.now(),
+                dur = 1400;
+              (function f(t) {
+                const k = Math.min((t - t0) / dur, 1);
+                el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3)));
+                if (k < 1) requestAnimationFrame(f);
+              })(t0);
+            });
+          }),
+        { threshold: 0.4 },
+      );
+      cio.observe(document.querySelector(".stats"));
+      // typing roles
+      const words = [
+        "Backend Engineer",
+        "PHP / Laravel Developer",
+        "API Integration Expert",
+        "ERP & CMS Builder",
+      ];
+      const tp = document.getElementById("typed");
+      if (!reduce) {
+        let wi = 0,
+          ci = 0,
+          del = false;
+        (function tick() {
+          const w = words[wi];
+          tp.textContent = w.slice(0, ci);
+          if (!del && ci < w.length) {
+            ci++;
+            setTimeout(tick, 80);
+          } else if (!del) {
+            del = true;
+            setTimeout(tick, 1500);
+          } else if (ci > 0) {
+            ci--;
+            setTimeout(tick, 40);
+          } else {
+            del = false;
+            wi = (wi + 1) % words.length;
+            setTimeout(tick, 300);
+          }
+        })();
+      }
+      // card spotlight follows mouse
+      document.addEventListener(
+        "mousemove",
+        (e) => {
+          const c = e.target.closest && e.target.closest(".card");
+          if (c) {
+            const r = c.getBoundingClientRect();
+            c.style.setProperty("--mx", e.clientX - r.left + "px");
+            c.style.setProperty("--my", e.clientY - r.top + "px");
+          }
+        },
+        { passive: true },
+      );
+      // scroll progress bar
+      const bar = document.getElementById("bar");
+      addEventListener(
+        "scroll",
+        () => {
+          const h = document.documentElement;
+          bar.style.width =
+            (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100 + "%";
+        },
+        { passive: true },
+      );
+      // contact form: opens the visitor's mail app (static site, no backend)
+      document.getElementById("f").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const d = Object.fromEntries(new FormData(e.target));
+        const body = `Name: ${d.name}\nEmail: ${d.email}\nPhone: ${d.phone || "-"}\n\n${d.message}`;
+        location.href = `mailto:shyammilan002@gmail.com?subject=${encodeURIComponent(d.subject)}&body=${encodeURIComponent(body)}`;
+        document.getElementById("msg").textContent = "Opening your email app…";
+      });
+    </script>
+  </body>
+</html>
